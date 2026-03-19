@@ -1,0 +1,169 @@
+.portfolio-page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+  
+  .portfolio-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .portfolio-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .account-summary { align-self: start; }
+  
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  
+  .summary-item { display: flex; flex-direction: column; gap: 6px; }
+  
+  .summary-value {
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  
+  .health-gauge { display: flex; flex-direction: column; gap: 12px; }
+  
+  .gauge-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .gauge-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+  
+  .gauge-value {
+    font-size: 2.5rem;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    line-height: 1;
+  }
+  
+  .gauge-track {
+    position: relative;
+    height: 12px;
+    border-radius: 99px;
+    overflow: visible;
+    margin: 4px 0;
+  }
+  
+  .gauge-zones {
+    display: flex;
+    height: 100%;
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  
+  .gauge-zone { flex: 1; height: 100%; }
+  .zone-red { background: #f87171; }
+  .zone-orange { background: #fb923c; }
+  .zone-yellow { background: #facc15; }
+  .zone-green { background: #4ade80; }
+  
+  .gauge-cursor {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 3px solid var(--bg-1);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    transition: left 0.5s ease;
+    z-index: 2;
+  }
+  
+  .gauge-labels {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--text-muted);
+  }
+  
+  .gauge-warning {
+    background: var(--red-dim);
+    border: 1px solid rgba(248,113,113,0.25);
+    border-radius: var(--radius-md);
+    padding: 10px 12px;
+    font-size: 0.8rem;
+    color: var(--red);
+  }
+  
+  .positions-list { display: flex; flex-direction: column; gap: 12px; }
+  
+  .position-row {
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 160px 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+  }
+  
+  .position-asset { display: flex; align-items: center; gap: 10px; }
+  .position-symbol { font-weight: 700; font-size: 0.95rem; }
+  .position-name { font-size: 0.72rem; color: var(--text-muted); }
+  
+  .position-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+  }
+  
+  .position-item.deposit { background: var(--green-dim); border: 1px solid rgba(74,222,128,0.15); }
+  .position-item.borrow { background: var(--yellow-dim); border: 1px solid rgba(250,204,21,0.15); }
+  
+  .position-type { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); }
+  .position-amount { font-family: var(--font-mono); font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+  .position-apy { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500; }
+  
+  .wallet-address {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    word-break: break-all;
+    padding: 10px 12px;
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+  
+  .not-connected-full {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 80px 24px;
+    color: var(--text-muted);
+  }
+  
+  .nc-icon { font-size: 3rem; color: var(--border); }
+  .nc-text { font-size: 1rem; }
+  
+  @media (max-width: 900px) {
+    .portfolio-top { grid-template-columns: 1fr; }
+    .summary-grid { grid-template-columns: 1fr; }
+    .position-row { grid-template-columns: 1fr; }
+  }

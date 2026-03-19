@@ -1,0 +1,126 @@
+.faucet-page {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+  
+  .faucet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  
+  .faucet-card {
+    background: var(--bg-1);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s;
+  }
+  
+  .faucet-card:hover { border-color: var(--border-hover); }
+  
+  .faucet-asset-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .faucet-asset-header .badge { margin-left: auto; }
+  
+  .faucet-symbol { font-size: 1rem; font-weight: 700; }
+  .faucet-name { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+  
+  .faucet-amount-display {
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .faucet-amount-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+  
+  .faucet-amount-value {
+    font-family: var(--font-mono);
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  
+  .faucet-amount-sym { font-size: 1rem; color: var(--text-secondary); }
+  
+  .faucet-balance {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+  }
+  
+  .faucet-contract {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .faucet-info-box {
+    background: var(--bg-1);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  
+  .sepolia-faucets {
+    background: var(--bg-1);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+  }
+  
+  .faucets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  
+  .eth-faucet-link {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    transition: all 0.15s;
+  }
+  
+  .eth-faucet-link:hover { border-color: var(--border-hover); background: var(--bg-3); }
+  
+  .efl-name { font-size: 0.875rem; font-weight: 700; color: var(--text-primary); }
+  .efl-desc { font-size: 0.78rem; color: var(--text-muted); }
+  .efl-arrow { position: absolute; top: 14px; right: 14px; font-size: 0.9rem; color: var(--accent); }
+  
+  @media (max-width: 768px) {
+    .faucet-grid { grid-template-columns: 1fr; }
+    .faucets-grid { grid-template-columns: 1fr 1fr; }
+  }
